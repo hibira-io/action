@@ -7,6 +7,10 @@ Use [Hibira](https://hibira.io) from a workflow:
 - **`push`**: send a push notification to your app's web, iOS or Android users.
 - **`waiting-room`**: open, pause or close a waiting room and let visitors in, for a launch or ticket drop on a schedule.
 
+## Why not GitHub's required reviewers?
+
+GitHub environments can wait for required reviewers, but on GitHub Free, Pro and Team that only works in **public** repositories. Private repositories need GitHub Enterprise ([GitHub docs](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments)). This action adds a manual approval step to any workflow, public or private, on every plan, and the approver answers from a link on their phone without a GitHub account. More on the options: [deploy approvals on private repos](https://hibira.io/topics/github-deploy-approvals-private-repos).
+
 ## Deploy approval
 
 ```yaml
